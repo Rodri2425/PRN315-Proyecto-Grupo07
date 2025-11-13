@@ -1,0 +1,7 @@
+# Carpetas de compilación y artefactos (Archivos que se generan automáticamente)
+/build/
+/dist/
+/web/WEB-INF/classes/
+
+# Configuraciones privadas de NetBeans (Específicas de tu máquina)
+/nbproject/private/
